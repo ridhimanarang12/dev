@@ -1,0 +1,11 @@
+/ridhima-terraform/.terraform.lock.hcl
+/ridhima-terraform/.terraform
+/terraform/.terraform
+/terraform/.terraform.lock.hcl
+.env.example
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.log

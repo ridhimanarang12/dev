@@ -5,7 +5,6 @@ pipeline{
     tools{
         jdk 'jdk-27'
     }
-
     parameters{
 
         string (name: 'TARGET', defaultValue:'dev', description: 'Environment value')

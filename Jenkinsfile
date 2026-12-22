@@ -3,7 +3,7 @@ pipeline{
     agent {label 'agent-shared-1'}
     
     tools{
-        jdk 'jdk-27'
+        jdk 'jdk27'
     }
     parameters{
 
